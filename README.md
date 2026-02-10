@@ -1,4 +1,4 @@
-# Mehmet – Antalya Web Tasarım & SEO Rehberi (2026)
+# Dijital Kılavuz – Antalya Web Tasarım & SEO Rehberi (2026)
 
 Bu repository, Antalya ve Türkiye genelindeki işletmeler için  
 **hız odaklı web tasarım**, **AI uyumlu SEO** ve **Google AI Overviews (SGE)** görünürlüğü üzerine teknik notlar içerir.
